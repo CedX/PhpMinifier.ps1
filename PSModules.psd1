@@ -1,5 +1,5 @@
 @{
-	"Belin.FSharp" = @{ repository = "PSGallery"; version = "[11.0.101,]" }
+	"Belin.FSharp" = @{ repository = "PSGallery"; version = "[11.0.102,]" }
 	Pester = @{ repository = "PSGallery"; version = "[6.3.0,]" }
 	PSScriptAnalyzer = @{ repository = "PSGallery"; version = "[1.25.0,]" }
 }
